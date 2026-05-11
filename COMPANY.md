@@ -31,7 +31,7 @@ metadata:
   read_by:
     - consult
     - gtm-au
-    - ipcom
+    - ip-com
     - sales-pipeline
     - all-engagement-spawns
     - all-vendor-spawns
