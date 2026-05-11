@@ -34,7 +34,7 @@ consent.
 ### 4. Access controls
 
 - Customer data: only Principal + Managing + assigned engagement AI workers
-- PII never appears in `mkt-brand/` or any external-facing repo
+- PII never appears in `mkt-branch/` or any external-facing repo
 - Repo visibility: any repo containing PII = private (no exceptions)
 
 ### 5. Encryption
